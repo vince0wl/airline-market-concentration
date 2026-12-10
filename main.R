@@ -28,4 +28,4 @@ source("scripts/06_eurostat_econometrics.R")
 # 8. Generazione ed esportazione automatica di tutti i grafici della tesi
 source("scripts/07_plots_generator.R")
 
-cat("\n[SUCCESS] Complimenti Dora! Tutti i modelli sono stati stimati e i grafici sono stati salvati correttamente in 'output/plots/'.\n")
+cat("\n[SUCCESS] Tutti i modelli sono stati stimati e i grafici sono stati salvati correttamente in 'output/plots/'.\n")
