@@ -11,9 +11,9 @@ library(lmtest)
 library(stargazer)
 
 # dati presi da Eurostat, Enac e Assaeroporti
-`eurostat` <- read.csv("data/raw/avia_par.gz")
-enac_p <- read_excel("data/raw/passeggeri.xlsx")
-enac_m <- read_excel("data/raw/movimenti.xlsx")
+`eurostat` <- read.csv("data/raw/eurostat/avia_par.gz")
+enac_p <- read_excel("data/raw/enac/passeggeri.xlsx")
+enac_m <- read_excel("data/raw/enac/movimenti.xlsx")
 
 # funzione di pulizia ricorsiva per Assaeroporti
 # Lo script legge la cartella, estrae l'anno a 4 cifre direttamente dal nome di ciascun file e unisce automaticamente tutti i
