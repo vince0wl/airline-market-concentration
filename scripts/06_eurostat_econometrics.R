@@ -37,11 +37,11 @@ model_df <- network %>%
   )
 
 # Modello Econometrico Baseline Completo
-model_network <- lm(logit_HHI ~ daily_pax + daily_pax_sq + Gini_network + 
+model_network_0 <- lm(logit_HHI ~ daily_pax + daily_pax_sq + Gini_network + 
                       share_top10 + growth + lcc_share, 
                     data = model_df)
 
-summary(model_network)
+summary(model_network_0)
 # INTERPRETAZIONE RISULTATI (MODEL_NETWORK):
 # - R-squared estremamente elevato (0.989): il modello descrive quasi la totalità della varianza della concentrazione delle rotte.
 # - daily_pax (-0.0007***) e growth (-0.0326***) sono significativi e negativi: confermano pienamente l'ipotesi H1 (effetto attrazione all'entrata). La crescita del traffico favorisce una naturale frammentazione delle quote sulle rotte.
