@@ -45,8 +45,8 @@ summary(model)
 # evidenziando che è la scala dei voli offerti a determinare la vera centralità 
 
 # Modello OLS con termini di Interazione (Analisi delle Elasticità) 
-model_interation <- lm(log_pax ~ log_movements * hub + log_movements * lcc, data = data)
-summary(model_interation)
+model_interaction <- lm(log_pax ~ log_movements * hub + log_movements * lcc, data = data)
+summary(model_interaction)
 # INTERPRETAZIONE:
 # - Negli scali regionali standard l'elasticità è pari a 1.069*** (l'offerta crea la domanda) 
 # - Negli Hub l'elasticità è inferiore (1.069 - 0.405 = 0.66*), indicando una domanda più rigida e satura 
