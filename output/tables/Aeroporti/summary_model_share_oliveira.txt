@@ -1,0 +1,67 @@
+Twoways effects Within Model
+
+Call:
+plm(formula = logit_share ~ daily_pax + daily_pax_sq + congestion_lag + 
+    (hub * daily_pax) + (lcc * daily_pax), data = pdata, effect = "twoways", 
+    model = "within")
+
+Unbalanced Panel: n = 40, T = 3-10, N = 368
+
+Residuals:
+    Min.  1st Qu.   Median  3rd Qu.     Max. 
+-1.98329 -0.12324  0.02067  0.13081  2.69413 
+
+Coefficients:
+                  Estimate  Std. Error t-value  Pr(>|t|)    
+daily_pax       0.13513173  0.02221449  6.0830 3.426e-09 ***
+daily_pax_sq   -0.00029318  0.00021790 -1.3455   0.17944    
+congestion_lag  7.54204403  1.88283967  4.0057 7.726e-05 ***
+daily_pax:hub  -0.06633766  0.03478057 -1.9073   0.05739 .  
+daily_pax:lcc  -0.05686420  0.02429757 -2.3403   0.01989 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Total Sum of Squares:    68.528
+Residual Sum of Squares: 53.635
+R-Squared:      0.21733
+Adj. R-Squared: 0.08522
+F-statistic: 17.4379 on 5 and 314 DF, p-value: 3.0753e-15
+      year        pax_total      movements_total        HHI               Gini       
+ Min.   :2010   Min.   :139836   Min.   :1311977   Min.   :0.09586   Min.   :0.6354  
+ 1st Qu.:2012   1st Qu.:147332   1st Qu.:1330104   1st Qu.:0.09883   1st Qu.:0.6411  
+ Median :2014   Median :153850   Median :1393043   Median :0.10201   Median :0.6481  
+ Mean   :2014   Mean   :160617   Mean   :1402793   Mean   :0.10131   Mean   :0.6532  
+ 3rd Qu.:2017   3rd Qu.:172734   3rd Qu.:1429313   3rd Qu.:0.10353   3rd Qu.:0.6612  
+ Max.   :2019   Max.   :193102   Max.   :1632406   Max.   :0.10657   Max.   :0.6842  
+   logit_HHI        daily_pax      daily_pax_sq    nat_congestion   
+ Min.   :-2.244   Min.   :383.1   Min.   :146776   Min.   :0.09839  
+ 1st Qu.:-2.210   1st Qu.:403.6   1st Qu.:162938   1st Qu.:0.10669  
+ Median :-2.175   Median :421.5   Median :177753   Median :0.11606  
+ Mean   :-2.183   Mean   :440.0   Mean   :195943   Mean   :0.11445  
+ 3rd Qu.:-2.159   3rd Qu.:473.2   3rd Qu.:224122   3rd Qu.:0.12096  
+ Max.   :-2.126   Max.   :529.0   Max.   :279891   Max.   :0.12839  
+
+Call:
+lm(formula = logit_HHI ~ daily_pax + daily_pax_sq + Gini + nat_congestion, 
+    data = model_data_HHI)
+
+Residuals:
+        1         2         3         4         5         6         7         8         9 
+ 0.010618 -0.003496 -0.004632 -0.002022 -0.014813  0.003538  0.023413 -0.017373  0.006571 
+       10 
+-0.001804 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)     2.249e+00  1.779e+00   1.264   0.2619  
+daily_pax      -1.035e-02  6.221e-03  -1.664   0.1570  
+daily_pax_sq    1.180e-05  6.836e-06   1.726   0.1450  
+Gini           -3.392e+00  1.098e+00  -3.089   0.0272 *
+nat_congestion  2.431e-01  1.701e+00   0.143   0.8919  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.01599 on 5 degrees of freedom
+Multiple R-squared:  0.9006,	Adjusted R-squared:  0.821 
+F-statistic: 11.32 on 4 and 5 DF,  p-value: 0.01014
+

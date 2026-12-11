@@ -1,0 +1,49 @@
+
+Call:
+lm(formula = log_pax ~ log_movements * hub + log_movements * 
+    lcc, data = data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.5383 -0.1515  0.0701  0.4019  2.3577 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)        -6.5002     0.3286 -19.784   <2e-16 ***
+log_movements       1.4143     0.0356  39.722   <2e-16 ***
+hub                 1.5025     3.7764   0.398    0.691    
+lcc                 2.7142     5.2549   0.517    0.606    
+log_movements:hub  -0.1817     0.3137  -0.579    0.563    
+log_movements:lcc  -0.2638     0.4810  -0.549    0.584    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.85 on 362 degrees of freedom
+Multiple R-squared:  0.8644,	Adjusted R-squared:  0.8625 
+F-statistic: 461.3 on 5 and 362 DF,  p-value: < 2.2e-16
+
+Twoways effects Within Model
+
+Call:
+plm(formula = logit_share ~ daily_pax + daily_pax_sq + congestion_lag + 
+    hub, data = pdata, effect = "twoways", model = "within")
+
+Unbalanced Panel: n = 40, T = 3-10, N = 368
+
+Residuals:
+     Min.   1st Qu.    Median   3rd Qu.      Max. 
+-1.984074 -0.123548  0.016788  0.124082  2.704303 
+
+Coefficients:
+                  Estimate  Std. Error t-value  Pr(>|t|)    
+daily_pax       0.10304853  0.01707594  6.0347 4.456e-09 ***
+daily_pax_sq   -0.00050013  0.00012355 -4.0481 6.500e-05 ***
+congestion_lag  7.97812176  1.88486755  4.2327 3.030e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Total Sum of Squares:    68.528
+Residual Sum of Squares: 54.686
+R-Squared:      0.202
+Adj. R-Squared: 0.073209
+F-statistic: 26.6633 on 3 and 316 DF, p-value: 2.1245e-15

@@ -1,0 +1,14 @@
+      year        pax_total      movements_total        HHI               Gini       
+ Min.   :2010   Min.   :139836   Min.   :1311977   Min.   :0.09586   Min.   :0.6354  
+ 1st Qu.:2012   1st Qu.:147332   1st Qu.:1330104   1st Qu.:0.09883   1st Qu.:0.6411  
+ Median :2014   Median :153850   Median :1393043   Median :0.10201   Median :0.6481  
+ Mean   :2014   Mean   :160617   Mean   :1402793   Mean   :0.10131   Mean   :0.6532  
+ 3rd Qu.:2017   3rd Qu.:172734   3rd Qu.:1429313   3rd Qu.:0.10353   3rd Qu.:0.6612  
+ Max.   :2019   Max.   :193102   Max.   :1632406   Max.   :0.10657   Max.   :0.6842  
+   logit_HHI        daily_pax      daily_pax_sq    nat_congestion   
+ Min.   :-2.244   Min.   :383.1   Min.   :146776   Min.   :0.09839  
+ 1st Qu.:-2.210   1st Qu.:403.6   1st Qu.:162938   1st Qu.:0.10669  
+ Median :-2.175   Median :421.5   Median :177753   Median :0.11606  
+ Mean   :-2.183   Mean   :440.0   Mean   :195943   Mean   :0.11445  
+ 3rd Qu.:-2.159   3rd Qu.:473.2   3rd Qu.:224122   3rd Qu.:0.12096  
+ Max.   :-2.126   Max.   :529.0   Max.   :279891   Max.   :0.12839  

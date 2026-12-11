@@ -1,0 +1,25 @@
+
+Call:
+lm(formula = logit_CR2 ~ daily_pax + daily_pax_sq + Gini + nat_congestion, 
+    data = model_data_extended)
+
+Residuals:
+         1          2          3          4          5          6          7          8 
+ 0.0120141 -0.0002642 -0.0057921 -0.0064744 -0.0063479 -0.0029266  0.0148121 -0.0090747 
+         9         10 
+ 0.0097019 -0.0056481 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)     4.862e+00  1.313e+00   3.704   0.0139 *
+daily_pax      -1.432e-02  4.591e-03  -3.120   0.0263 *
+daily_pax_sq    1.646e-05  5.045e-06   3.263   0.0224 *
+Gini           -3.234e+00  8.103e-01  -3.990   0.0104 *
+nat_congestion -1.566e+00  1.255e+00  -1.247   0.2675  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.0118 on 5 degrees of freedom
+Multiple R-squared:  0.9553,	Adjusted R-squared:  0.9196 
+F-statistic: 26.73 on 4 and 5 DF,  p-value: 0.001429
+

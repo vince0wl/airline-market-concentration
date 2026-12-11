@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = log_pax ~ log_movements + congestion_lag + hub + 
+    lcc, data = data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-2.88388 -0.20735  0.02877  0.30955  0.70796 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    -5.27269    0.19091 -27.619   <2e-16 ***
+log_movements   1.06347    0.02379  44.697   <2e-16 ***
+congestion_lag 22.07914    0.80626  27.385   <2e-16 ***
+hub            -0.17481    0.11185  -1.563   0.1189    
+lcc            -0.17691    0.08280  -2.137   0.0333 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4852 on 363 degrees of freedom
+Multiple R-squared:  0.9557,	Adjusted R-squared:  0.9552 
+F-statistic:  1957 on 4 and 363 DF,  p-value: < 2.2e-16
+

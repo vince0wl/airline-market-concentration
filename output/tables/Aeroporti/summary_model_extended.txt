@@ -1,0 +1,147 @@
+
+Call:
+lm(formula = logit_HHI ~ daily_pax + share_top10 + Gini + nat_congestion, 
+    data = model_data_extended)
+
+Residuals:
+        1         2         3         4         5         6         7         8         9 
+ 0.003509 -0.013475  0.011748 -0.004313 -0.004680  0.004819  0.013298 -0.017426  0.004729 
+       10 
+ 0.001792 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)    -4.1320464  1.4066423  -2.938   0.0323 *
+daily_pax      -0.0003681  0.0004250  -0.866   0.4261  
+share_top10     4.5251191  1.8008349   2.513   0.0536 .
+Gini           -1.5307956  0.7174727  -2.134   0.0860 .
+nat_congestion -2.6242928  0.8798211  -2.983   0.0307 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.01343 on 5 degrees of freedom
+Multiple R-squared:  0.9299,	Adjusted R-squared:  0.8738 
+F-statistic: 16.58 on 4 and 5 DF,  p-value: 0.004327
+
+
+Call:
+lm(formula = logit_HHI_flights ~ daily_pax + share_top10 + Gini + 
+    nat_congestion, data = model_data_extended)
+
+Residuals:
+        1         2         3         4         5         6         7         8         9 
+ 0.001140  0.013285  0.006333 -0.012839 -0.010668  0.004069  0.004154 -0.017303  0.024639 
+       10 
+-0.012809 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)    -4.5225657  1.8742495  -2.413   0.0606 .
+daily_pax      -0.0014333  0.0005663  -2.531   0.0525 .
+share_top10     4.7536801  2.3994827   1.981   0.1044  
+Gini           -1.5796343  0.9559807  -1.652   0.1594  
+nat_congestion  2.5340865  1.1722982   2.162   0.0830 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.01789 on 5 degrees of freedom
+Multiple R-squared:  0.9418,	Adjusted R-squared:  0.8953 
+F-statistic: 20.24 on 4 and 5 DF,  p-value: 0.002736
+
+
+Call:
+lm(formula = logit_CR2 ~ daily_pax + daily_pax_sq + Gini + nat_congestion, 
+    data = model_data_extended)
+
+Residuals:
+         1          2          3          4          5          6          7          8 
+ 0.0120141 -0.0002642 -0.0057921 -0.0064744 -0.0063479 -0.0029266  0.0148121 -0.0090747 
+         9         10 
+ 0.0097019 -0.0056481 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)     4.862e+00  1.313e+00   3.704   0.0139 *
+daily_pax      -1.432e-02  4.591e-03  -3.120   0.0263 *
+daily_pax_sq    1.646e-05  5.045e-06   3.263   0.0224 *
+Gini           -3.234e+00  8.103e-01  -3.990   0.0104 *
+nat_congestion -1.566e+00  1.255e+00  -1.247   0.2675  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.0118 on 5 degrees of freedom
+Multiple R-squared:  0.9553,	Adjusted R-squared:  0.9196 
+F-statistic: 26.73 on 4 and 5 DF,  p-value: 0.001429
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                  Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)    -4.13204640  1.00618080  -4.1067 0.0092941 ** 
+daily_pax      -0.00036805  0.00018059  -2.0381 0.0971051 .  
+share_top10     4.52511910  1.48052067   3.0564 0.0282164 *  
+Gini           -1.53079556  0.13530470 -11.3137 9.432e-05 ***
+nat_congestion -2.62429284  0.26960134  -9.7340 0.0001945 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+

@@ -1,0 +1,24 @@
+Twoways effects Within Model
+
+Call:
+plm(formula = log_pax ~ log_movements + log_cargo, data = pdata, 
+    effect = "twoways", model = "within")
+
+Unbalanced Panel: n = 40, T = 3-10, N = 368
+
+Residuals:
+     Min.   1st Qu.    Median   3rd Qu.      Max. 
+-2.591870 -0.070007 -0.013038  0.065122  1.876207 
+
+Coefficients:
+               Estimate Std. Error t-value Pr(>|t|)    
+log_movements  0.743308   0.043060 17.2620   <2e-16 ***
+log_cargo     -0.018333   0.017655 -1.0384   0.2999    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Total Sum of Squares:    68.286
+Residual Sum of Squares: 35.199
+R-Squared:      0.48454
+Adj. R-Squared: 0.40323
+F-statistic: 148.991 on 2 and 317 DF, p-value: < 2.22e-16

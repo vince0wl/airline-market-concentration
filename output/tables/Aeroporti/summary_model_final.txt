@@ -1,0 +1,25 @@
+
+Call:
+lm(formula = logit_HHI ~ daily_pax + daily_pax_sq + Gini + nat_congestion, 
+    data = model_data_HHI)
+
+Residuals:
+        1         2         3         4         5         6         7         8         9 
+ 0.010618 -0.003496 -0.004632 -0.002022 -0.014813  0.003538  0.023413 -0.017373  0.006571 
+       10 
+-0.001804 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)     2.249e+00  1.779e+00   1.264   0.2619  
+daily_pax      -1.035e-02  6.221e-03  -1.664   0.1570  
+daily_pax_sq    1.180e-05  6.836e-06   1.726   0.1450  
+Gini           -3.392e+00  1.098e+00  -3.089   0.0272 *
+nat_congestion  2.431e-01  1.701e+00   0.143   0.8919  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.01599 on 5 degrees of freedom
+Multiple R-squared:  0.9006,	Adjusted R-squared:  0.821 
+F-statistic: 11.32 on 4 and 5 DF,  p-value: 0.01014
+

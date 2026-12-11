@@ -1,0 +1,28 @@
+Twoways effects Within Model
+
+Call:
+plm(formula = logit_share ~ daily_pax + daily_pax_sq + congestion_lag + 
+    (hub * daily_pax) + (lcc * daily_pax), data = pdata, effect = "twoways", 
+    model = "within")
+
+Unbalanced Panel: n = 40, T = 3-10, N = 368
+
+Residuals:
+    Min.  1st Qu.   Median  3rd Qu.     Max. 
+-1.98329 -0.12324  0.02067  0.13081  2.69413 
+
+Coefficients:
+                  Estimate  Std. Error t-value  Pr(>|t|)    
+daily_pax       0.13513173  0.02221449  6.0830 3.426e-09 ***
+daily_pax_sq   -0.00029318  0.00021790 -1.3455   0.17944    
+congestion_lag  7.54204403  1.88283967  4.0057 7.726e-05 ***
+daily_pax:hub  -0.06633766  0.03478057 -1.9073   0.05739 .  
+daily_pax:lcc  -0.05686420  0.02429757 -2.3403   0.01989 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Total Sum of Squares:    68.528
+Residual Sum of Squares: 53.635
+R-Squared:      0.21733
+Adj. R-Squared: 0.08522
+F-statistic: 17.4379 on 5 and 314 DF, p-value: 3.0753e-15
