@@ -80,5 +80,3 @@ ggplot(model_df, aes(x = time)) +
   theme_minimal()
 
 ggsave("output/plots/hhi_vs_gini_eurostat.png", width = 8, height = 6, dpi = 150)
-
-cat("\n[OK] Tutti i grafici sono stati salvati correttamente nella cartella 'output/plots/'!\n")
