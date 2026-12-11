@@ -1,0 +1,24 @@
+
+Call:
+lm(formula = logit_HHI ~ Gini_network + share_top10 + growth + 
+    lcc_share, data = model_df)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.047060 -0.014586 -0.001245  0.010471  0.071406 
+
+Coefficients:
+             Estimate Std. Error  t value Pr(>|t|)    
+(Intercept)  -7.48103    0.05116 -146.231  < 2e-16 ***
+Gini_network  0.83082    0.14695    5.654 1.18e-07 ***
+share_top10  10.27995    0.34147   30.105  < 2e-16 ***
+growth       -0.06513    0.01785   -3.648    4e-04 ***
+lcc_share     0.83587    0.14702    5.685 1.02e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.02116 on 114 degrees of freedom
+  (1 osservazione eliminata a causa di un valore mancante)
+Multiple R-squared:  0.9733,	Adjusted R-squared:  0.9724 
+F-statistic:  1039 on 4 and 114 DF,  p-value: < 2.2e-16
+

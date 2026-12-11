@@ -1,0 +1,26 @@
+
+Call:
+lm(formula = logit_HHI ~ daily_pax + daily_pax_sq + Gini_network + 
+    share_top10 + growth + lcc_share, data = model_df)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.023245 -0.009657 -0.001184  0.006326  0.039108 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -6.636e+00  7.212e-02 -92.009  < 2e-16 ***
+daily_pax    -7.342e-04  1.514e-04  -4.849 4.03e-06 ***
+daily_pax_sq  2.855e-07  1.812e-07   1.575  0.11807    
+Gini_network  7.640e-01  9.351e-02   8.170 5.18e-13 ***
+share_top10   7.274e+00  3.087e-01  23.560  < 2e-16 ***
+growth       -3.256e-02  1.148e-02  -2.836  0.00542 ** 
+lcc_share    -1.532e-01  1.177e-01  -1.302  0.19568    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.0132 on 112 degrees of freedom
+  (1 osservazione eliminata a causa di un valore mancante)
+Multiple R-squared:  0.9898,	Adjusted R-squared:  0.9892 
+F-statistic:  1809 on 6 and 112 DF,  p-value: < 2.2e-16
+

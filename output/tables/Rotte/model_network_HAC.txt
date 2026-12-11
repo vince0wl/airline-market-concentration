@@ -1,0 +1,15 @@
+MODELLO NETWORK - NEWEY WEST HAC
+Lag = 2
+
+
+t test of coefficients:
+
+              Estimate Std. Error   t value  Pr(>|t|)    
+(Intercept)  -7.481028   0.063364 -118.0650 < 2.2e-16 ***
+Gini_network  0.830819   0.172655    4.8120 4.618e-06 ***
+share_top10  10.279951   0.353608   29.0716 < 2.2e-16 ***
+growth       -0.065134   0.017415   -3.7402 0.0002894 ***
+lcc_share     0.835866   0.204297    4.0914 8.028e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+

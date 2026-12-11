@@ -1,0 +1,25 @@
+
+Call:
+lm(formula = logit_CR2 ~ daily_pax + daily_pax_sq + Gini_network + 
+    n_routes + dummy_alitalia_2017 + dummy_linate_bridge, data = cr2_data)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.261969 -0.046491  0.005602  0.051257  0.118765 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         -3.670e+00  2.948e-01 -12.448  < 2e-16 ***
+daily_pax            1.449e-03  9.998e-04   1.449 0.150144    
+daily_pax_sq        -4.599e-07  1.140e-06  -0.404 0.687306    
+Gini_network         1.933e+00  5.565e-01   3.474 0.000729 ***
+n_routes            -1.707e-03  3.705e-04  -4.606 1.08e-05 ***
+dummy_alitalia_2017  1.641e-02  2.369e-02   0.693 0.489960    
+dummy_linate_bridge -1.845e-01  5.451e-02  -3.384 0.000983 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.07599 on 113 degrees of freedom
+Multiple R-squared:  0.5053,	Adjusted R-squared:  0.479 
+F-statistic: 19.23 on 6 and 113 DF,  p-value: 2.397e-15
+

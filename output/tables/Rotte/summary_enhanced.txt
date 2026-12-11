@@ -1,0 +1,24 @@
+
+Call:
+lm(formula = logit_HHI ~ daily_pax + n_routes + Gini_network + 
+    dummy_alitalia_2017 + dummy_linate_bridge, data = network_enhanced)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.080117 -0.015783  0.003599  0.016566  0.059175 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         -6.3873369  0.0958924 -66.609  < 2e-16 ***
+daily_pax            0.0005735  0.0001370   4.185 5.63e-05 ***
+n_routes            -0.0015903  0.0001282 -12.402  < 2e-16 ***
+Gini_network         3.2807721  0.1912258  17.157  < 2e-16 ***
+dummy_alitalia_2017 -0.0170612  0.0082326  -2.072   0.0405 *  
+dummy_linate_bridge -0.0343817  0.0173120  -1.986   0.0494 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.02642 on 114 degrees of freedom
+Multiple R-squared:  0.9595,	Adjusted R-squared:  0.9577 
+F-statistic:   540 on 5 and 114 DF,  p-value: < 2.2e-16
+

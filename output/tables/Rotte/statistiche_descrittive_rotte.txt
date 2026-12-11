@@ -1,0 +1,7 @@
+
+Statistiche Descrittive: Flussi Mensili per Rotta (Eurostat)
+========================================================
+Statistic                     N    Mean St. Dev. Min Max
+--------------------------------------------------------
+Passeggeri per Tratta/Mese 102,145  14     18     0  212
+--------------------------------------------------------

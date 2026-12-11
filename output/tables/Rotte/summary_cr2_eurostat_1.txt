@@ -1,0 +1,25 @@
+
+Call:
+lm(formula = logit_CR2 ~ daily_pax + daily_pax_sq + Gini_network + 
+    +growth + lcc_share, data = cr2_data)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.202009 -0.048771  0.007486  0.056287  0.159557 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -2.827e+00  3.622e-01  -7.806 3.26e-12 ***
+daily_pax    -1.856e-06  8.674e-04  -0.002    0.998    
+daily_pax_sq -1.184e-06  1.069e-06  -1.108    0.270    
+Gini_network  1.080e-01  4.725e-01   0.229    0.820    
+growth       -5.920e-03  6.786e-02  -0.087    0.931    
+lcc_share    -2.393e+00  5.416e-01  -4.419 2.29e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.07808 on 113 degrees of freedom
+  (1 osservazione eliminata a causa di un valore mancante)
+Multiple R-squared:  0.4754,	Adjusted R-squared:  0.4522 
+F-statistic: 20.48 on 5 and 113 DF,  p-value: 1.647e-14
+

@@ -1,0 +1,16 @@
+MODELLO ENHANCED - NEWEY WEST HAC
+Lag = 2
+
+
+t test of coefficients:
+
+                       Estimate  Std. Error  t value  Pr(>|t|)    
+(Intercept)         -6.38733687  0.08910438 -71.6838 < 2.2e-16 ***
+daily_pax            0.00057348  0.00012975   4.4200 2.263e-05 ***
+n_routes            -0.00159028  0.00015047 -10.5688 < 2.2e-16 ***
+Gini_network         3.28077211  0.18565585  17.6713 < 2.2e-16 ***
+dummy_alitalia_2017 -0.01706118  0.00917165  -1.8602  0.065433 .  
+dummy_linate_bridge -0.03438174  0.01181817  -2.9092  0.004357 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
